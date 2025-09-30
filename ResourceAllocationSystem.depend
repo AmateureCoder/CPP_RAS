@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1759231244 source:c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\main.cpp
+	"common.hpp"
+	"knapsack_solver.hpp"
+	"scheduler.hpp"
+	"coin_change.hpp"
+	<vector>
+	<iomanip>
+
+1759095498 c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\common.hpp
+	<iostream>
+	<vector>
+	<string>
+	<algorithm>
+	<fstream>
+	<sstream>
+	<iomanip>
+
+1759075732 c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\knapsack_solver.hpp
+	"common.hpp"
+
+1759075821 c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\scheduler.hpp
+	"common.hpp"
+	<utility>
+
+1759075546 c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\coin_change.hpp
+	<vector>
+
+1759075588 source:c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\coin_change.cpp
+	"coin_change.hpp"
+	<vector>
+	<algorithm>
+	<climits>
+
+1759075666 source:c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\knapsack_solver.cpp
+	"knapsack_solver.hpp"
+
+1759075857 source:c:\users\charlie\desktop\summer 25\advalgolab\labpresentation\resourceallocationsystem\scheduler.cpp
+	"scheduler.hpp"
+	<iostream>
+

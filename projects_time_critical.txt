@@ -1,0 +1,8 @@
+EmergencyFix 1000 2000 5 1
+SecurityPatch 800 1500 3 1
+Hotfix 600 1200 2 1
+UrgentUpdate 1200 2500 4 2
+CriticalBug 900 1800 3 1
+SystemRestore 1500 3000 6 2
+DataRecovery 2000 4000 8 3
+BackupRestore 700 1400 4 1

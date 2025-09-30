@@ -1,0 +1,10 @@
+Tutorials 1000 0 30 10
+Workshops 1500 0 25 8
+Research 2000 0 60 20
+Community 800 0 15 5
+Documentation 500 0 20 6
+Training 1200 0 18 7
+Outreach 900 0 22 8
+Development 1800 0 35 12
+Support 600 0 10 3
+Mentoring 700 0 12 4
